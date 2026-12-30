@@ -1,0 +1,13 @@
+{
+  "exclude_os": [
+    {
+      "OS": "archlinux"
+    },
+    {
+      "OS": "kali"
+    },
+    {
+      "OS": "ubi"
+    }
+  ]
+}

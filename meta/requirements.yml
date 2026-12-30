@@ -1,7 +1,17 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# v1.2.2
 - name: andrewrothstein.epel
-  version: v1.1.11
+  src: https://github.com/andrewrothstein/ansible-epel.git
+  scm: git
+  version: f48eec297284129d374d7dfe4ba46385c9e4415b
+# v1.3.0
 - name: andrewrothstein.openssl
-  version: v1.2.1
+  src: https://github.com/andrewrothstein/ansible-openssl.git
+  scm: git
+  version: 8a36bba8269acf583a9574a5d172883119a55ad6
+# v1.2.0
 - name: andrewrothstein.curl
-  version: v1.1.1
+  src: https://github.com/andrewrothstein/ansible-curl.git
+  scm: git
+  version: 35207bf137a184c293d5416d1b655d6dcb865abe
