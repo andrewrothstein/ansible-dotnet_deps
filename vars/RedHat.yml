@@ -1,7 +1,8 @@
 ---
-dotnet_deps:
+# EL 10 only has lttng-ust in CRB, which is off by default. The .NET runtime package does not require it
+dotnet_deps: '{{ dotnet_deps_el + (["lttng-ust"] if ansible_distribution_major_version is version("10", "<") else []) }}'
+dotnet_deps_el:
   - libunwind
-  - lttng-ust
   - libuuid
   - krb5-libs
   - libicu
